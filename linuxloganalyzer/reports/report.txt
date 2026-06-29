@@ -1,0 +1,20 @@
+==================================================
+Linux Log Analysis Report
+==================================================
+
+Failed Logins : 4
+Successful Logins : 1
+Errors : 3
+Warnings : 2
+Critical Issues : 1
+Fatal Issues : 1
+Service Failures : 1
+
+Most Frequent Error
+Database Connection Failed
+
+Detailed Errors
+--------------------------------------------------
+Jul 30 10:23:18 server application: ERROR Database Connection Failed
+Jul 30 10:26:15 server application: ERROR Unable to Load Configuration
+Jul 30 10:30:18 server mysql: ERROR Connection Timeout
